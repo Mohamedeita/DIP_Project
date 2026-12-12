@@ -1,5 +1,3 @@
-"""Streamlit version of the Pixel Lab image processing project."""
-
 from io import BytesIO
 from pathlib import Path
 
